@@ -15,6 +15,7 @@ A practical, tool-agnostic skill library for planning, creating, editing, and pu
 | [Editing & Pacing](skills/editing-and-pacing/SKILL.md) | Build a clear, engaging edit with intentional rhythm and transitions. |
 | [Audio & Captions](skills/audio-and-captions/SKILL.md) | Plan voice, music, sound effects, subtitles, and accessibility. |
 | [Social Video QA & Publishing](skills/social-video-qa-publishing/SKILL.md) | Check platform readiness and prepare Instagram publishing assets. |
+| [Stickman Video Director](skills/stickman-video-director/SKILL.md) | Integrate an open-source script-to-stickman-video workflow with AI coding agents. |
 
 ## Suggested workflow
 
@@ -22,11 +23,17 @@ A practical, tool-agnostic skill library for planning, creating, editing, and pu
 2. Write the script and define the key message.
 3. Build the storyboard and shot plan.
 4. Generate or capture footage using the appropriate tools.
-5. Edit for clarity, rhythm, and retention.
+5. Edit for clarity, rhythm, and transitions.
 6. Finish audio, captions, and platform checks.
-7. Prepare the final Instagram publishing package.
+7. Prepare the final publishing package for Instagram, YouTube, or TikTok.
 
 Use only the steps that fit the project. A simple video does not need a heavyweight production process.
+
+## External tools and integrations
+
+- **Stickman Video Director:** https://github.com/kaomei/stickman-video-director
+  - The integration guide in this repository links to the upstream Skill rather than copying its extensive style references and runtime.
+  - The upstream project is MIT-licensed; external APIs, model credits, fonts, music, and bundled assets may have separate costs or licenses.
 
 ## Skill format
 
