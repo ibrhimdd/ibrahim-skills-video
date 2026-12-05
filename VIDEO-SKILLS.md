@@ -12,7 +12,7 @@ Muse من Meta هو وكيل ذكاء اصطناعي، وMeta أعلنت عن Mu
 
 | الأداة | الرابط | الاستخدام | المتطلبات / ملاحظات |
 |---|---|---|---|
-| Muse Image / Muse Video | https://muse.ai/ | وكيل Muse من Meta وتوليد الصور والفيديو؛ دعم صوت أصلي في Muse Video حسب إعلان Meta | حساب Muse؛ إتاحة الفيديو تعتمد على الحساب والمنطقة والمنتج |
+| Muse Image / Muse Video | https://muse.ai/ | وكيل Muse من Meta؛ Meta أعلنت Muse Video مع صوت أصلي، وتكامل useapi يوثق مقاطع 10 ثوانٍ بصوت | حساب Muse؛ مدة 10 ثوانٍ موثقة لتكامل useapi وليست ضمانًا لكل واجهة أو حساب |
 | useapi.net Muse MCP | https://useapi.net/docs/api-muse-v1/mcp | خادم MCP مستضاف يوفّر 37 أداة للتعامل مع Muse | توكن useapi.net وحساب Muse؛ طرف ثالث وليس Meta |
 | useapi/muse-api | https://github.com/useapi/muse-api | أمثلة وسكريبتات وتكامل MCP وSkill جاهز | توكن useapi؛ Node.js أو Python حسب المثال؛ بعض السكريبتات تحتاج curl وjq |
 | FFmpeg | https://ffmpeg.org/ | قص ودمج وتحويل وترميز وحرق ترجمة وتجهيز فيديو رأسي 9:16 | تثبيت FFmpeg محليًا |
